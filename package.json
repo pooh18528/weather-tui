@@ -1,0 +1,17 @@
+{
+  "name": "weather-tui",
+  "version": "1.0.0",
+  "description": "TUI weather app using Open-Meteo API",
+  "type": "module",
+  "bin": {
+    "weather-tui": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node smoke-test.mjs"
+  },
+  "dependencies": {
+    "ink": "^5.0.1",
+    "react": "^18.3.1"
+  }
+}
